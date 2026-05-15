@@ -19,6 +19,8 @@ from app.core.logging import get_logger, setup_logging
 from app.db.cache import close_redis
 from app.db.session import close_db, init_db
 from app.middleware.middleware import (
+import utils.transport
+import utils.session
     CorrelationIDMiddleware,
     RequestLoggingMiddleware,
     SecurityHeadersMiddleware,
